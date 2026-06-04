@@ -1,0 +1,29 @@
+##fileformat=VCFv4.2
+##fileDate=20240601
+##reference=GRCh38
+##source=ExamplePipeline_v1.0
+##FILTER=<ID=PASS,Description="All filters passed">
+##INFO=<ID=DP,Number=1,Type=Integer,Description="Total read depth at the locus">
+##INFO=<ID=AF,Number=A,Type=Float,Description="Allele frequency in the sample">
+##INFO=<ID=GENE,Number=1,Type=String,Description="Gene symbol (informational)">
+##INFO=<ID=ASSEMBLY,Number=1,Type=String,Description="Reference genome assembly">
+##
+## ARCHIVO VCF DE EJEMPLO — variant-annotation-basics
+##
+## Contiene 5 variantes reales registradas en ClinVar con significado clínico conocido:
+##
+##   1. rs80357906  chr17:43045629  BRCA1 5382insC  → Patogénica (cáncer de mama/ovario)
+##   2. rs80359550  chr13:32338271  BRCA2 6174delT  → Patogénica (cáncer de mama, Ashkenazi)
+##   3. rs113993960 chr7:117548628  CFTR F508del    → Patogénica (fibrosis quística)
+##   4. rs1799966   chr17:43091983  BRCA1 IVS16     → Benigna / Probablemente benigna
+##   5. rs28934578  chr17:7674220   TP53 R175H      → Patogénica (síndrome de Li-Fraumeni)
+##
+## Coordenadas en GRCh38 (hg38). Las variantes de inserción/deleción
+## se representan con el nucleótido ancla incluido (convención VCF estándar).
+##
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+17	43045629	rs80357906	C	CT	100	PASS	DP=52;AF=0.50;GENE=BRCA1;ASSEMBLY=GRCh38
+13	32338271	rs80359550	AT	A	95	PASS	DP=48;AF=0.48;GENE=BRCA2;ASSEMBLY=GRCh38
+7	117548628	rs113993960	CTTT	C	98	PASS	DP=63;AF=0.52;GENE=CFTR;ASSEMBLY=GRCh38
+17	43091983	rs1799966	A	G	90	PASS	DP=55;AF=0.51;GENE=BRCA1;ASSEMBLY=GRCh38
+17	7674220	rs28934578	G	A	92	PASS	DP=47;AF=0.50;GENE=TP53;ASSEMBLY=GRCh38

@@ -1,0 +1,19 @@
+# variant-annotation-basics — dependencias Python
+#
+# Este proyecto usa únicamente la biblioteca estándar de Python 3.8+,
+# por lo que no requiere instalación de paquetes externos.
+#
+# Módulos de stdlib utilizados:
+#   - urllib.request / urllib.parse / urllib.error  → peticiones HTTP a la API de NCBI
+#   - json      → parseo de respuestas JSON de ClinVar
+#   - csv       → escritura del informe de salida
+#   - argparse  → interfaz de línea de comandos
+#   - os / sys  → manejo de rutas y salida del proceso
+#   - time      → pausas para respetar el límite de la API
+#   - datetime  → marca de tiempo en el informe
+#
+# OPCIONAL — para análisis posterior del CSV:
+#   pip install pandas openpyxl   # permite abrir el CSV con pandas y exportar a .xlsx
+#
+# OPCIONAL — para mayor velocidad en las peticiones HTTP:
+#   pip install requests          # alternativa a urllib con mejor manejo de timeouts
